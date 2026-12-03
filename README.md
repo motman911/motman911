@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Motman, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
+<img src="assets/hero.svg" alt="Motman Kabashi, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
 
 <p>
 <a href="https://www.linkedin.com/in/motman-nour-elnabi-ahmed-16b4552ba/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
@@ -12,19 +12,11 @@
 
 <h2><img src="assets/h-about.svg" alt="About" height="46"/></h2>
 
-I'm **Motman**, a **software engineer** based in **Kigali, Rwanda**. I have about a year and a half of hands-on experience shipping **Flutter** apps, with a background in **web development** and **cybersecurity**. I studied Software Engineering at **Kigali Independent University (ULK)**.
+I'm **Motman Kabashi**, a **software engineer** based in **Kigali, Rwanda**. I have about a year and a half of hands-on experience shipping **Flutter** apps, with a background in **web development** and **cybersecurity**. I studied Software Engineering at **Kigali Independent University (ULK)**.
 
 I'm also Co-Founder and **CTO of [Motnix Tech](https://motnix.tech)**, a software company we started in 2025 and registered in Rwanda in July 2026. As CTO I own the technical direction of our products: what we build, how we build it and how we ship it.
 
 <sub>مهندس برمجيات (Flutter) في كيغالي، رواندا. درست هندسة البرمجيات في جامعة كيغالي المستقلة، ومؤسس مشارك و CTO في Motnix Tech.</sub>
-
-<img src="assets/divider.svg" alt="" width="100%"/>
-
-<h2><img src="assets/h-projects.svg" alt="Projects" height="46"/></h2>
-
-<img src="assets/projects.svg" alt="Projects. SudaFood: multi-vendor food delivery app with customer, vendor, driver and admin roles for Sudan and Rwanda, built with Flutter and Firebase, live pilot in Kigali. THE VISION: app for international students in Rwanda with housing search, SDG/RWF currency conversion, courses and events news, Flutter and Firebase, live. LifeFlow: habit, goals and task productivity app, Flutter and Firebase, I contributed to development. In design: Dental Hub, a dental clinic booking platform for the Sudanese market, and Wanassa, a remote mental health assessment and support app starting in Sudan. Earlier and academic work: Hospital Patient Management System in C, Skimo Store in PHP and MySQL, Data Structures in C++, Akan Birthday Calculator in JavaScript, formFeed in PHP, Nour App in Flutter, MOTNIX Lab Python prototypes." width="100%"/>
-
-The source code of these products is private. If you are a founder, investor or potential client and want to talk architecture, reach out on [LinkedIn](https://www.linkedin.com/in/motman-nour-elnabi-ahmed-16b4552ba/).
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
