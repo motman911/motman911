@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Motman, Co-Founder and CTO at Motnix Tech, Software Engineer, Kigali, Rwanda" width="100%"/>
+<img src="assets/hero.svg" alt="Motman, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
 
 <p>
 <a href="https://www.linkedin.com/in/motman-nour-elnabi-ahmed-16b4552ba/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
@@ -14,15 +14,15 @@
 
 ## About
 
-I'm **Motman**, Co-Founder and **CTO of [Motnix Tech](https://motnix.tech)**, a software company based in **Kigali, Rwanda**. We started in 2025 and registered the company in Rwanda in July 2026. As CTO I own the technical direction of our products: what we build, how we build it and how we ship it.
+I'm **Motman**, a **software engineer** based in **Kigali, Rwanda**. I have about a year and a half of hands-on experience shipping **Flutter** apps, with a background in **web development** and **cybersecurity**. I studied Software Engineering at **Kigali Independent University (ULK)**.
 
-I'm a **software engineer** who still builds. I have about a year and a half of hands-on experience shipping **Flutter** apps, with a background in **web development** and **cybersecurity**. I'm also studying Software Engineering at **Kigali Independent University (ULK)**.
+I'm also Co-Founder and **CTO of [Motnix Tech](https://motnix.tech)**, a software company we started in 2025 and registered in Rwanda in July 2026. As CTO I own the technical direction of our products: what we build, how we build it and how we ship it.
 
-<sub>مؤسس مشارك و CTO في Motnix Tech، مهندس برمجيات (Flutter) وطالب هندسة برمجيات في جامعة كيغالي المستقلة، كيغالي، رواندا.</sub>
+<sub>مهندس برمجيات (Flutter) في كيغالي، رواندا. درست هندسة البرمجيات في جامعة كيغالي المستقلة، ومؤسس مشارك و CTO في Motnix Tech.</sub>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## What we build at Motnix Tech
+## What I build
 
 | Product | What it is | Stack | Status |
 |---|---|---|---|
@@ -41,11 +41,11 @@ The source code of these products is private. If you are a founder, investor or 
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## How we work
+## How I work
 
-- **Core team + specialists.** A core team owns each project end to end, and we bring in specialist talent per project.
-- **Pilot before scaling.** We put products in front of real users, like the SudaFood pilot in Kigali, before we push growth.
-- **Automation where it pays off.** Workflow automation, API integrations and AI agents, built and tested internally first.
+- **Ship small, learn from real users.** I put products in front of people, like the SudaFood pilot in Kigali, before pushing growth.
+- **Own it end to end.** From architecture to release, with specialist help where a project needs it.
+- **Automate where it pays off.** Workflow automation, API integrations and AI agents, built and tested internally first.
 
 ## Open to
 
@@ -55,6 +55,6 @@ Conversations with founders, partners and clients about **mobile and web app dev
 
 <br/>
 
-<img src="assets/footer.svg" alt="Build, Launch, Scale" width="100%"/>
+<img src="assets/footer.svg" alt="Build, Ship, Learn" width="100%"/>
 
 </div>
