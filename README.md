@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v2.svg" alt="Motman Kabashi, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
+<img src="assets/hero-v3.svg" alt="Motman Kabashi, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
 
 <p>
 <a href="https://www.linkedin.com/in/motman-nour-elnabi-ahmed-16b4552ba/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
@@ -20,9 +20,9 @@ I'm also Co-Founder and **CTO of [Motnix Tech](https://motnix.tech)**, a softwar
 
 <img src="assets/divider-v2.svg" alt="" width="100%"/>
 
-<h2><img src="assets/h-skills-v2.svg" alt="Skills" height="46"/></h2>
+<h2><img src="assets/h-skills-v3.svg" alt="Skills" height="46"/></h2>
 
-<img src="assets/skills-v2.svg" alt="Skills. Mobile: Flutter, Dart. Web: React, JavaScript, Bootstrap, Node.js. Backend: .NET, Laravel, Django, Python. Data and cloud: Firebase, MongoDB, REST APIs. Automation and AI: workflow automation, AI agents, API integrations. Security: cybersecurity background." width="100%"/>
+<img src="assets/skills-v3.svg" alt="Skills. Mobile: Flutter, Dart. Web: React, JavaScript, Bootstrap, Node.js. Backend: .NET, Laravel, Django, Python. Data and cloud: Firebase, MongoDB, REST APIs. Automation and AI: workflow automation, AI agents, API integrations. Security: cybersecurity background." width="100%"/>
 
 <img src="assets/divider-v2.svg" alt="" width="100%"/>
 
