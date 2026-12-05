@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v5.svg" alt="Motman Kabashi, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
+<img src="assets/hero-v6.svg" alt="Motman Kabashi, Software Engineer, Co-Founder and CTO at Motnix Tech, Kigali, Rwanda" width="100%"/>
 
 <p>
 <a href="https://www.linkedin.com/in/motman-nour-elnabi-ahmed-16b4552ba/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
